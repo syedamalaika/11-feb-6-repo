@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXE | The Art of Refinement</title>
+    <!-- Google Fonts: Playfair for elegance, Inter for modernism -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="loader">
+        <div class="loader-content">
+            <span class="loader-logo">LUXE</span>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div id="cursor"></div>
+    <div id="cursor-blur"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <a href="#collections" class="nav-link">Collections</a>
+                <a href="#about" class="nav-link">Our Story</a>
+            </div>
+            <div class="logo">LUXE</div>
+            <div class="nav-right">
+                <a href="#" class="nav-icon"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href="#" class="nav-icon"><i class="fa-solid fa-bag-shopping"></i><span>(0)</span></a>
+                <div class="menu-toggle">
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero">
+            <div class="hero-bg">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=2070&auto=format&fit=crop" alt="Luxury Fashion" class="parallax-bg">
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <span class="hero-tag reveal">Haute Couture 2026</span>
+                <h1 class="reveal">Crafted For Those<br>Who Value <span class="italic">Elegance</span></h1>
+                <p class="reveal">Timeless design. Exceptional quality. Beyond the ordinary.</p>
+                <div class="hero-actions reveal">
+                    <a href="#products" class="btn-luxe">Explore Collection</a>
+                    <a href="#about" class="btn-link">Discover Story</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+                <span>Scroll</span>
+            </div>
+        </section>
+
+        <!-- Brand Story (Editorial Style) -->
+        <section id="about">
+            <div class="container">
+                <div class="editorial-grid">
+                    <div class="ed-text reveal">
+                        <span class="section-label">Legacy</span>
+                        <h2>A legacy of <br>craftsmanship.</h2>
+                        <p>Since 1924, LUXE has been synonymous with the finest materials and an uncompromising eye for detail. We believe that true luxury is not just seen, but felt.</p>
+                        <a href="#" class="btn-link gold">Our Heritage <i class="fa-solid fa-arrow-right-long"></i></a>
+                    </div>
+                    <div class="ed-image reveal">
+                        <div class="img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1558507652-2d9626c4e67a?q=80&w=1000&auto=format&fit=crop" alt="Craftsmanship">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products (Floating Layout) -->
+        <section id="products">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>The <span class="italic">Masterpieces</span></h2>
+                </div>
+                <div class="product-showcase">
+                    <!-- Product 1 -->
+                    <div class="product-item reveal">
+                        <div class="product-img-box">
+                            <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?q=80&w=1000&auto=format&fit=crop" alt="Watch">
+                            <div class="product-overlay">
+                                <button class="btn-add">Add to Selection</button>
+                            </div>
+                        </div>
+                        <div class="product-meta">
+                            <div class="p-title">Aethelgard Watch</div>
+                            <div class="p-price">$24,000</div>
+                        </div>
+                    </div>
+                    <!-- Product 2 (Offset) -->
+                    <div class="product-item offset reveal">
+                        <div class="product-img-box">
+                            <img src="https://images.unsplash.com/photo-1614179662130-90766286703f?q=80&w=1000&auto=format&fit=crop" alt="Perfume">
+                            <div class="product-overlay">
+                                <button class="btn-add">Add to Selection</button>
+                            </div>
+                        </div>
+                        <div class="product-meta">
+                            <div class="p-title">Royal Oud Noir</div>
+                            <div class="p-price">$1,200</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories (Full Width Immersive) -->
+        <section id="collections">
+            <div class="collection-intro reveal">
+                <h2>Curated <span class="italic">Essentials</span></h2>
+            </div>
+            <div class="immersive-grid">
+                <div class="imm-item reveal">
+                    <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?q=80&w=1000&auto=format&fit=crop" alt="Men">
+                    <div class="imm-content">
+                        <h3>L'Homme</h3>
+                        <a href="#">Explore</a>
+                    </div>
+                </div>
+                <div class="imm-item reveal">
+                    <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=1000&auto=format&fit=crop" alt="Women">
+                    <div class="imm-content">
+                        <h3>La Femme</h3>
+                        <a href="#">Explore</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonial (Minimalist Focus) -->
+        <section id="testimonials">
+            <div class="container reveal">
+                <div class="quote-icon">“</div>
+                <blockquote>
+                    "LUXE isn't just a brand; it's a philosophy of living well. There is nothing else like it."
+                </blockquote>
+                <cite>Lord Alexander Sterling</cite>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section id="cta">
+            <div class="cta-bg">
+                <img src="https://images.unsplash.com/photo-1531259683007-016a7b628fc3?q=80&w=2000&auto=format&fit=crop" alt="Luxury Interior">
+            </div>
+            <div class="cta-content reveal">
+                <h2>Experience the <br>Unforgettable.</h2>
+                <a href="#" class="btn-luxe white">Book a Private Tour</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="f-top">
+                <div class="f-logo">LUXE</div>
+                <div class="f-nav">
+                    <div class="f-col">
+                        <h4>Boutiques</h4>
+                        <a href="#">Paris</a>
+                        <a href="#">London</a>
+                        <a href="#">New York</a>
+                    </div>
+                    <div class="f-col">
+                        <h4>House</h4>
+                        <a href="#">The Craftsmen</a>
+                        <a href="#">Sustainability</a>
+                        <a href="#">Events</a>
+                    </div>
+                    <div class="f-col">
+                        <h4>Client Care</h4>
+                        <a href="#">Contact</a>
+                        <a href="#">Private Concierge</a>
+                        <a href="#">Returns</a>
+                    </div>
+                </div>
+            </div>
+            <div class="f-bottom">
+                <div class="f-info">&copy; 2026 LUXE Haute Couture. All Rights Reserved.</div>
+                <div class="f-social">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-vimeo-v"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
